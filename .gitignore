@@ -1,0 +1,37 @@
+# Build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/bin/
+/dist/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Test coverage
+coverage.*
+
+# IDE
+.idea/
+.vscode/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Local configuration
+config.local.yaml
+config.local.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
